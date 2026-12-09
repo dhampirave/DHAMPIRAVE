@@ -49,6 +49,7 @@ layout: main.njk
     <div class="update">
         <h2>Updates</h2>
         <ul>
+            <li>12-09-2026 - Properly added an <a href="/about">About</a> page</li>
             <li>9-24-2026 - Updated the Resources page, now known as <a href="bookmarks">Bookmarks</a></li>
             <li>9-18-2026 - added <a href="/artwork">Art</a> and Resources pages</li>
             <li>9-16-2026 - added rss feed, reorganized css pages</li>

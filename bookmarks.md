@@ -68,7 +68,7 @@ layout: main.njk
 <h3>Linux stuff</h3>
 I generally reccomend using linux but just as a disclaimer DO NOT get into this unless you are absolutely sure you want to try it out and are able to make the switch
 <ul>
-    <li><a href="https://www.linuxmint.com/">Linux Mint</a> - The distro I use. I use the MATE version</li>
+    <li><a href="https://www.linuxmint.com/">Linux Mint</a> - The distro I use. I use the Xfce version</li>
     <li><a href="https://distrochooser.de/en/">Distrochooser</a> - A quiz that helps you determine which distro you can use!</li>
     <li><a href="https://distrowatch.com/">DistroWatch</a> - Info and news on various Linux and BSD based distros</li>
     <li><a href="https://cachyos.org/">CachyOS</a> - Arch based distro aimed at beginners. Never tried it but it seems cool</li>
@@ -98,8 +98,9 @@ I use Firefox, specifically the Developer Edition
     <li><a href="https://darkreader.org/">Dark Reader</a> - Adds a dark mode for every website (some sites look better than others)</li>
 </ul>
 
-<h3> Windows stuff (that i dont use anymore...)</h3>
+<h3> Windows stuff</h3>
 <ul>
+    <li><a href="https://winutil.christitus.com/">Winutil</a> - Windows debloater</li>
     <li><a href="https://www.oo-software.com/en/shutup10">O&O ShutUp10++</a> - Antispy tool for Windows 10/11</li>
     <li><a href="https://winaerotweaker.com/">Winero Tweaker</a> - Tuning app for Windows 7/8/10/11</li>
     <li><a href="https://www.majorgeeks.com/files/details/10appsmanager.html">10AppsManager</a> - Uninstalls and/or reinstalls the preinstalled Windows 10 apps</li>

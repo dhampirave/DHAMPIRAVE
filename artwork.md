@@ -9,9 +9,11 @@ If you are interested, **[commission](https://ko-fi.com/dhampirave)** me or even
 
 ## 2026
 <div class="artgallery">
-    <img src="images/myart/2026/hiyahide transparent.png" alt="A chibi of Biwa Hiyahide from Umamusume.'">
-    <img src="images/myart/2026/taishin transparent.png" alt="A chibi of Narita Taishin from Umamusume.'">
-    <img src="images/myart/2026/tickezo transparent.png" alt="A chibi of Winning Ticket from Umamusume.'">
+    <img src="images/myart/2026/mtfk.png" alt="A chibi of Matikanefukukitaru from Umamusume.">
+    <img src="images/myart/2026/mt.png" alt="A chibi of Matikanetannauser from Umamusume.">
+    <img src="images/myart/2026/hiyahide transparent.png" alt="A chibi of Biwa Hiyahide from Umamusume.">
+    <img src="images/myart/2026/taishin transparent.png" alt="A chibi of Narita Taishin from Umamusume.">
+    <img src="images/myart/2026/tickezo transparent.png" alt="A chibi of Winning Ticket from Umamusume.">
     <img src="images/myart/2026/self.jpg" alt="Self portrait">
     <img src="images/myart/2026/kaistacey for breezy.jpg" alt="Kaito Goshikida and Stacey from Zenkaiger. The former is hugging the latter and saying 'Lets love eachother at FULL POWER'">
     <img src="images/myart/2026/tfaredesign.png" alt="My Transformers Animated self insert">

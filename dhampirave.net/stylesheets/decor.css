@@ -22,7 +22,7 @@
  --green: #0a4717;
  --red: #A40000;
  --orange: #B65A00;
- --yellow: #846802;
+ --yellow: #5c4708;
 }
 /*Dark Mode*/
 @media(prefers-color-scheme: dark){
@@ -76,5 +76,5 @@ blockquote{
 	margin: 5px;
 }
 
-.ibdr img {border: 1px solid var(--pink);}
+.ibdr img {border: 1px solid var(--fg);}
 
